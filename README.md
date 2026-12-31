@@ -70,9 +70,7 @@
 3. Turn on what you want to see in the list on the left. To have it always there, turn on **Open at
    Login** in **Settings › General**.
 
-> [!NOTE]
-> Mac Stats is a personal project and isn't notarized by Apple. If macOS won't open it the first time, go
-> to **System Settings › Privacy & Security** and click **Open Anyway**.
+The app is signed and notarized by Apple.
 
 ## Make it yours
 
